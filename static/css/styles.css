@@ -1,0 +1,53 @@
+/* Coffee & Wifi App Styles */
+
+body {
+    background-color: #333;
+    color: white;
+}
+
+.jumbotron {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+    height: 100vh;
+    color: white;
+    background-color: #1abc9c;
+}
+
+.space-above {
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.btn {
+    margin: 5px;
+}
+
+.table {
+    color: white !important;
+}
+
+.table th,
+.table td {
+    border-color: #555;
+}
+
+.table-dark {
+    background-color: #333;
+}
+
+a {
+    color: #1abc9c;
+}
+
+a:hover {
+    color: #16a085;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
